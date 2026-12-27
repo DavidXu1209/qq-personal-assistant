@@ -1,5 +1,7 @@
 # QQ 个人 AI 助理
 
+![Engine](https://img.shields.io/badge/Engine-Node.js-green) ![Platform](https://img.shields.io/badge/Platform-Windows-blue) ![Bridge](https://img.shields.io/badge/Bridge-QQ%20%2F%20NapCat-orange)
+
 通过 QQ 整理通知、提取事项、发送提醒，并同步到 iPhone 的 iCloud 日历。面向 Windows 10/11，使用本机已登录的 Codex 和独立 QQ 机器人小号。
 
 ## 下载
